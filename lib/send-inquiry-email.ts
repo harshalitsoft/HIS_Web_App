@@ -129,10 +129,53 @@ async function sendViaResend(payload: InquiryPayload) {
   }
 }
 
+function sendViaConsole(payload: InquiryPayload) {
+  const { subject, text } = buildEmailContent(payload);
+  console.info("[inquiry:console]", subject);
+  console.info(text);
+}
+
+function hasSmtpCredentials() {
+  return Boolean(process.env.SMTP_USER && process.env.SMTP_PASS);
+}
+
+function hasResendCredentials() {
+  return Boolean(process.env.RESEND_API_KEY && process.env.INQUIRY_TO_EMAIL);
+}
+
+function hasAzureCredentials() {
+  return Boolean(process.env.AZURE_EMAIL_API_URL);
+}
+
+function resolveProvider(): string {
+  const configured = (process.env.EMAIL_PROVIDER ?? "smtp").toLowerCase();
+
+  if (configured === "console") return "console";
+
+  if (configured === "azure" && hasAzureCredentials()) return "azure";
+  if (configured === "resend" && hasResendCredentials()) return "resend";
+  if ((configured === "smtp" || configured === "default") && hasSmtpCredentials()) {
+    return "smtp";
+  }
+
+  // Local/dev without credentials: accept the inquiry and log it
+  if (process.env.NODE_ENV !== "production") {
+    console.warn(
+      `[inquiry] EMAIL_PROVIDER=${configured} is not configured; using console fallback.`
+    );
+    return "console";
+  }
+
+  return configured;
+}
+
 export async function sendInquiryEmail(payload: InquiryPayload) {
-  const provider = (process.env.EMAIL_PROVIDER ?? "smtp").toLowerCase();
+  const provider = resolveProvider();
 
   switch (provider) {
+    case "console":
+      sendViaConsole(payload);
+      return;
     case "azure":
       await sendViaAzure(payload);
       return;
@@ -140,9 +183,12 @@ export async function sendInquiryEmail(payload: InquiryPayload) {
       await sendViaResend(payload);
       return;
     case "smtp":
-    default:
       await sendViaSmtp(payload);
       return;
+    default:
+      throw new Error(
+        `Unknown or unconfigured EMAIL_PROVIDER "${provider}". Set SMTP, Resend, or Azure credentials.`
+      );
   }
 }
 

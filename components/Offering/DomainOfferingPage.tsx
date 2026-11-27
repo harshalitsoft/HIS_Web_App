@@ -64,80 +64,54 @@ interface DomainOfferingPageProps {
 
 export default function DomainOfferingPage({ page }: DomainOfferingPageProps) {
   const { header, offeringsHeading, offerings } = page;
-  const titleClassName = ["main-title", header.titleClass].filter(Boolean).join(" ");
 
   return (
     <>
       <header>
-        <div
-          className={`p-3 p-md-5 m-3 m-md-5${
-            page.slug === "domain-learning-management-system" ? " lms-title-main-wrap" : ""
-          }`}
-        >
-          <div className="col col text-center">
-            <h1 className={`${titleClassName} mt-5 mt-lg-4 mt-md-3`}>{header.title}</h1>
+        <div className="p-3 p-md-5 m-3 m-md-5 domain-page-header">
+          <div className="col text-center">
+            <h1 className="main-title domains-title mt-5 mt-lg-4 mt-md-3">{header.title}</h1>
             <p className="healthCare-tagline">{header.tagline}</p>
 
-            {header.hasIntroSection ? (
-              <section className="my-xl-5 pt-xl-5">
-                <div className="container services-about-section-container">
-                  <div className="row d-flex services-abt-wrap">
-                    <div className="col-12 col-xl-6 col-md-12 picture-col d-flex align-items-center justify-content-center my-xl-2 my-md-4">
-                      <div className="services-abt-grad">
-                        <img
-                          src={`/images/${header.image}`}
-                          alt={header.imageAlt}
-                          className={`img-fluid ${header.imageClass}`.trim()}
-                          loading="lazy"
-                        />
-                      </div>
+            <section className="my-xl-5 pt-xl-5">
+              <div className="container services-about-section-container">
+                <div className="row d-flex services-abt-wrap align-items-center">
+                  <div className="col-12 col-xl-6 col-md-12 picture-col d-flex align-items-center justify-content-center my-xl-2 my-md-4">
+                    <div className="services-abt-grad">
+                      <img
+                        src={`/images/${header.image}`}
+                        alt={header.imageAlt}
+                        className={`img-fluid ${header.imageClass}`.trim()}
+                        loading="lazy"
+                      />
                     </div>
-                    <div className="col-12 col-xl-6 col-md-12 text-col d-flex align-items-center justify-content-center flex-column">
-                      <div>
-                        <p className="mb-2 text-justify">{header.intro}</p>
-                      </div>
-                      <div className="row align-self-md-start d-flex ms-0 ps-0 flex-column mt-3">
-                        <div className="col d-flex align-items-center justify-content-start ms-0 ps-0 align-self-md-start mx-4">
-                          <a
-                            href="#OfferingsSection"
-                            className="btn custom-btn rounded-pill px-4 ms-0 m-2"
-                            aria-label="Explore Button"
-                          >
-                            Explore
-                          </a>
-                          <a
-                            href="/contactus"
-                            className="btn custom-btn-outline rounded-pill px-4"
-                            aria-label="Contact Us Button"
-                          >
-                            Contact Us
-                          </a>
-                        </div>
+                  </div>
+                  <div className="col-12 col-xl-6 col-md-12 text-col d-flex align-items-center justify-content-center flex-column">
+                    <div>
+                      <p className="mb-2 text-justify">{header.intro}</p>
+                    </div>
+                    <div className="row align-self-md-start d-flex ms-0 ps-0 flex-column mt-3">
+                      <div className="col d-flex align-items-center justify-content-start ms-0 ps-0 align-self-md-start mx-4">
+                        <a
+                          href="#OfferingsSection"
+                          className="btn custom-btn rounded-pill px-4 ms-0 m-2"
+                          aria-label="Explore Button"
+                        >
+                          Explore
+                        </a>
+                        <a
+                          href="/contactus"
+                          className="btn custom-btn-outline rounded-pill px-4"
+                          aria-label="Contact Us Button"
+                        >
+                          Contact Us
+                        </a>
                       </div>
                     </div>
                   </div>
                 </div>
-              </section>
-            ) : (
-              <div className="row">
-                <div className="col justify-content-center mt-4 mx-4">
-                  <a
-                    href="#OfferingsSection"
-                    className="btn custom-btn rounded-pill px-4 m-2"
-                    aria-label="Explore Button"
-                  >
-                    Explore
-                  </a>
-                  <a
-                    href="/contactus"
-                    className="btn custom-btn-outline rounded-pill px-4"
-                    aria-label="Contact Us Button"
-                  >
-                    Contact Us
-                  </a>
-                </div>
               </div>
-            )}
+            </section>
           </div>
         </div>
       </header>
@@ -161,7 +135,8 @@ export default function DomainOfferingPage({ page }: DomainOfferingPageProps) {
           <div className="row">
             <div className="col services-C2A-wrap d-flex flex-column align-items-center justify-content-center">
               <p className="text-center mb-3">
-                Ready to build solutions for your {header.title.toLowerCase()} needs? Get in touch with our team.
+                Ready to build solutions for your {header.title.toLowerCase()} needs? Get in touch with
+                our team.
               </p>
               <button
                 className="C2A-btn blue mt-2"

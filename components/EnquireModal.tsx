@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useCallback, useEffect, useState } from "react";
+import { getInquiryFormErrors, getMessageLengthHint, isInquiryFormValid, MESSAGE_MIN_LENGTH } from "@/lib/inquiry-form";
 
 const INQUIRY_API = "/api/send-inquiry";
 
@@ -27,6 +28,8 @@ export default function EnquireModal() {
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [submitError, setSubmitError] = useState("");
+
+  const canSubmit = isInquiryFormValid(form) && !submitting;
 
   const close = useCallback(() => {
     setOpen(false);
@@ -70,21 +73,7 @@ export default function EnquireModal() {
   }, [open, close]);
 
   const validate = (): boolean => {
-    const next: Partial<FormFields> = {};
-
-    if (form.name.trim().length < 2) {
-      next.name = "Please enter your name (at least 2 characters).";
-    }
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
-      next.email = "Please enter a valid email address.";
-    }
-    if (!/^\d{10}$/.test(form.phone.trim())) {
-      next.phone = "Please enter a valid 10-digit phone number.";
-    }
-    if (form.message.trim().length < 10) {
-      next.message = "Please enter a message (at least 10 characters).";
-    }
-
+    const next = getInquiryFormErrors(form);
     setErrors(next);
     return Object.keys(next).length === 0;
   };
@@ -92,7 +81,7 @@ export default function EnquireModal() {
   const onSubmit = async (event: FormEvent) => {
     event.preventDefault();
     setSubmitError("");
-    if (!validate()) return;
+    if (!canSubmit || !validate()) return;
 
     setSubmitting(true);
     try {
@@ -242,8 +231,16 @@ export default function EnquireModal() {
                     id="form2-message"
                     value={form.message}
                     onChange={(e) => setForm((prev) => ({ ...prev, message: e.target.value }))}
+                    minLength={MESSAGE_MIN_LENGTH}
+                    aria-describedby="form2-message-hint"
                     required
                   />
+                  <div
+                    id="form2-message-hint"
+                    className={`form-char-hint${form.message.trim().length >= MESSAGE_MIN_LENGTH ? " is-met" : ""}`}
+                  >
+                    {getMessageLengthHint(form.message)}
+                  </div>
                   {errors.message && <div className="enquire-field-error">{errors.message}</div>}
                 </div>
                 {submitError && <div className="enquire-field-error text-center mb-2">{submitError}</div>}
@@ -253,7 +250,8 @@ export default function EnquireModal() {
                   type="submit"
                   className="btn modal-submit-button px-5"
                   id="modalSubmitButtonMobile"
-                  disabled={submitting}
+                  disabled={!canSubmit}
+                  aria-disabled={!canSubmit}
                 >
                   {submitting ? "Sending..." : "Submit Inquiry"}
                 </button>

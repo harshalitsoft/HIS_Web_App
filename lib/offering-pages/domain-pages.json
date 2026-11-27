@@ -54,12 +54,12 @@
     "header": {
       "title": "Healthcare",
       "tagline": "Best technology solutions for your healthcare organization",
-      "titleClass": "",
-      "image": "",
-      "imageAlt": "",
-      "imageClass": "mb-3",
-      "intro": "",
-      "hasIntroSection": false
+      "titleClass": "domains-title",
+      "image": "HealthCare_Software_Product_Development.webp",
+      "imageAlt": "Illustration of healthcare professionals using digital software solutions",
+      "imageClass": "healthcare-main-image",
+      "intro": "From advanced telemedicine platforms to robust electronic health record systems, we design healthcare software that helps providers stay ahead in modern medicine. Our team understands clinical workflows, compliance needs, and the pressure to deliver safer, faster care. Whether you need custom EHRs, billing and claims systems, patient portals, or integrated health platforms, we build solutions tailored to your organization. With deep experience across healthcare providers and product teams, we help you improve patient outcomes, reduce administrative burden, and protect sensitive data. Connect with us to explore how we can support your next healthcare initiative.",
+      "hasIntroSection": true
     },
     "offeringsHeading": "Our Expertise and Services",
     "offerings": [
@@ -115,9 +115,9 @@
     "header": {
       "title": "Learning Management System",
       "tagline": "Advanced technology solutions for your learning management system.",
-      "titleClass": "lms-title",
+      "titleClass": "domains-title",
       "image": "lms-main-image.webp",
-      "imageAlt": "A laptop showing web sample application",
+      "imageAlt": "A laptop showing a learning management system application",
       "imageClass": "lms-main-image",
       "intro": "Online learning is gaining traction, calling for a more reliable platform to deliver an efficient learning experience. And we create solutions that flaunt best in class features, packed together to create offer comprehensive results. Harshal IT Soft focuses on making the learning experience more personalized and engaging. Our application development starts from gathering details about your needs to supporting you when you go live. We recognise and take care of the possible shortcomings these systems are used to encounter to make sure you never have to come across those issues later. With a very talented pool of professionals, we provide end to end solutions that speak for its perfection. To find out more, do not hesitate to contact us at your preferred time. We are here to help!",
       "hasIntroSection": true
@@ -127,7 +127,7 @@
       {
         "title": "Fast Insight and Progress Tracking",
         "image": "progress-tracking-lms.webp",
-        "imageAlt": "Three doctors describing healthcare software development concept",
+        "imageAlt": "Dashboard illustration showing student progress tracking in an LMS",
         "summary": "Manage your students’ scores, course progress, and other insights with the click of a button. Track all the details of every user without getting any heavy lifting. A complete mobile-friendly solution that can help users access their details anytime.",
         "details": "A neat dashboard showing just the important information to keep the noise away. Get to know about upcoming tests, certifications and more by just logging into our learning management solutions.",
         "reversed": false
@@ -135,7 +135,7 @@
       {
         "title": "Build Course Library",
         "image": "course-library-lms.webp",
-        "imageAlt": "A Clock, Calendar, stethoscope, Heart Icon and a mobile app showing electronic health record",
+        "imageAlt": "Illustration of an online course library and learning materials",
         "summary": "Users get to create their own course lists and manage their time accordingly. The application specifies all the important dates and details of the live sessions if any as well as completed chapters.",
         "details": "It is easy to toggle between different courses and access materials instantly. In short, learning made easy, even for those not much acquainted with computers and basic internet browsing.",
         "reversed": true
@@ -143,7 +143,7 @@
       {
         "title": "Custom Branding and Diverse Learning Support",
         "image": "diverse-learning-support.webp",
-        "imageAlt": "A women explaining billing software used in a medical",
+        "imageAlt": "Illustration of branded e-learning and remote classroom tools",
         "summary": "We help you make our solutions yours. Harshal IT Soft values the personal branding of its clients. Our platform is completely customizable. So, you can add features or decide to include them later, whatever you choose will work for us.",
         "details": "Our applications offer remote access for conducting classes seamlessly using a variety of options. Whether you use the whiteboard or share your screen or even carry video conferencing, the platform eases the overall learning process exponentially.",
         "reversed": false

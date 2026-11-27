@@ -40,3 +40,67 @@ body {
   vertical-align: -0.15em;
   animation: explore-arrow-bounce 1s ease-in-out infinite;
 }
+
+/* Interactive particle mesh behind home hero */
+.hm-header-shell {
+  position: relative;
+  isolation: isolate;
+}
+
+.hm-header-main {
+  position: relative;
+  overflow: hidden;
+}
+
+.particle-mesh-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hm-header-main > .hm-title-wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.hm-quote-success {
+  color: var(--voilet, #512bd4);
+  font-weight: 600;
+  font-size: 1.15rem;
+  padding: 0.85rem 1.5rem;
+  background: rgba(81, 43, 212, 0.08);
+  border: 1px solid rgba(81, 43, 212, 0.2);
+  border-radius: 0.75rem;
+  max-width: 28rem;
+  margin-inline: auto;
+}
+
+.hm-quote-error {
+  color: #c62828;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.hm-quote-honeypot {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.form-char-hint {
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #9398af;
+  text-align: left;
+}
+
+.form-char-hint.is-met {
+  color: #512bd4;
+}

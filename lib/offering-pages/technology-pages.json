@@ -793,5 +793,425 @@
         }
       ]
     }
+  },
+  "technology-ai": {
+    "type": "technology",
+    "slug": "technology-ai",
+    "metadata": {
+      "title": "AI Development Services | Artificial Intelligence Solutions",
+      "description": "Harness AI with Harshal IT Soft — from NLP and computer vision to predictive analytics. Build intelligent, scalable applications tailored to your business."
+    },
+    "header": {
+      "title": "AI Solutions",
+      "breadcrumb": "AI",
+      "poster": "GoogleAI.webp",
+      "video": "Artificial Intelligence Video1.mp4"
+    },
+    "about": {
+      "heading": "What is an AI Solution?",
+      "image": "AI_Application-mockup.svg",
+      "imageAlt": "Laptop showing AI-powered application interfaces",
+      "summary": "AI solutions use Artificial Intelligence to analyze data, recognize patterns, and make automated decisions. From natural language processing to computer vision, these systems help businesses automate workflows, surface insights, and deliver smarter experiences.",
+      "details": "Typical AI applications combine data pipelines, trained models, and processing systems that turn raw information into predictions or actions. Whether you need chatbots, document intelligence, recommendation engines, or imaging tools, AI can scale across web, mobile, and enterprise platforms while continuously improving from real-world usage.",
+      "ctaText": "At Harshal IT Soft, our experts design practical AI solutions aligned with your goals. Get in touch to explore what AI can do for your organization."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of AI Solutions",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Here are some of the major advantages AI brings to modern applications:",
+      "consIntro": "A few factors to weigh before investing in AI initiatives:",
+      "pros": [
+        {
+          "title": "Smarter Automation",
+          "content": "AI reduces manual effort by automating repetitive tasks such as classification, data entry, and routing. Teams free up capacity for higher-value work while processes run faster and with fewer errors."
+        },
+        {
+          "title": "Actionable Insights",
+          "content": "Machine learning models uncover patterns in large datasets that are hard to spot manually. Businesses gain predictive insights for demand, risk, personalization, and operational efficiency."
+        },
+        {
+          "title": "Natural Language & Vision",
+          "content": "NLP and computer vision enable apps to understand text, speech, and images. That unlocks assistants, document processing, quality inspection, and richer user experiences."
+        },
+        {
+          "title": "Scalable Intelligence",
+          "content": "Cloud-hosted models and APIs let you start small and scale as demand grows. The same intelligence layer can power websites, mobile apps, and internal tools consistently."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Data Quality Dependence",
+          "content": "AI outcomes are only as good as the training and operational data behind them. Incomplete or biased data can reduce accuracy and require ongoing governance."
+        },
+        {
+          "title": "Implementation Complexity",
+          "content": "Selecting models, integrating pipelines, and validating results needs specialist expertise. Without clear use cases, projects can overrun budget or miss business impact."
+        },
+        {
+          "title": "Ongoing Tuning",
+          "content": "Models drift as data and user behavior change. Successful AI solutions need monitoring, updates, and human oversight for sensitive decisions."
+        }
+      ]
+    }
+  },
+  "technology-cloud": {
+    "type": "technology",
+    "slug": "technology-cloud",
+    "metadata": {
+      "title": "Cloud Application Development Services | Cloud Solutions",
+      "description": "Build scalable, secure cloud applications with Harshal IT Soft. Optimize resources, improve operations, and deliver modern services on AWS, Azure, and more."
+    },
+    "header": {
+      "title": "Cloud Development",
+      "breadcrumb": "Cloud",
+      "poster": "cloud-app-video-thumbnail-new.webp",
+      "video": "cloud-app.mp4"
+    },
+    "about": {
+      "heading": "What is a Cloud Application?",
+      "image": "cloud-application-mockup.svg",
+      "imageAlt": "Laptop illustrating cloud application architecture",
+      "summary": "In a cloud-based paradigm, data processing and computation are offloaded to remote servers, reducing the need for extensive local hardware. Cloud applications let you harness on-demand infrastructure to improve operations, optimize resources, and deliver enhanced services.",
+      "details": "Shared infrastructure from cloud providers improves scalability and flexibility while helping control cost. Teams deploy, iterate, and scale faster — focusing on innovation instead of maintaining servers. From SaaS products to internal portals, cloud apps power resilient, globally available experiences.",
+      "ctaText": "Wonder what you can achieve with cloud solutions? Connect with Harshal IT Soft to map the right architecture for your needs."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Cloud Apps",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Cloud development offers clear advantages for growing organizations:",
+      "consIntro": "A few trade-offs to plan for when moving to the cloud:",
+      "pros": [
+        {
+          "title": "Elastic Scalability",
+          "content": "Scale compute and storage up or down based on demand. You avoid over-provisioning hardware and stay ready for traffic spikes without long procurement cycles."
+        },
+        {
+          "title": "Lower Infrastructure Overhead",
+          "content": "Managed services reduce the burden of patching, backups, and capacity planning. Teams spend more time on product features and less on undifferentiated operations."
+        },
+        {
+          "title": "Global Reach & Reliability",
+          "content": "Multi-region deployment and built-in redundancy improve uptime and latency for users worldwide. Disaster recovery becomes more practical and cost-effective."
+        },
+        {
+          "title": "Faster Delivery",
+          "content": "CI/CD, containers, and platform services accelerate releases. Features reach customers sooner with safer, repeatable deployments."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Cost Visibility",
+          "content": "Pay-as-you-go pricing is flexible but can surprise teams without monitoring and governance. Right-sizing and tagging are essential for control."
+        },
+        {
+          "title": "Migration Effort",
+          "content": "Legacy systems may need redesign to take full advantage of cloud patterns. A phased migration plan reduces risk and downtime."
+        },
+        {
+          "title": "Security Shared Responsibility",
+          "content": "Providers secure the platform, but you remain responsible for identities, data, and application configuration. Strong controls and compliance practices are still required."
+        }
+      ]
+    }
+  },
+  "technology-lowcode": {
+    "type": "technology",
+    "slug": "technology-lowcode",
+    "metadata": {
+      "title": "Low Code Application Development Services | Rapid App Delivery",
+      "description": "Accelerate delivery with low-code platforms. Harshal IT Soft builds secure, scalable, and compliant applications in a fraction of the traditional time and cost."
+    },
+    "header": {
+      "title": "Low Code Development",
+      "breadcrumb": "Low Code",
+      "poster": "Power_Platform.webp",
+      "video": "web-app.mp4"
+    },
+    "about": {
+      "heading": "What is Low Code Development?",
+      "image": "Power_Platform.webp",
+      "imageAlt": "Visual low-code platform used to build business applications",
+      "summary": "Low-code platforms let teams assemble applications with visual designers, reusable components, and limited custom code. You can swiftly construct and deploy secure, scalable, and compliant applications in a fraction of the time and cost of traditional development.",
+      "details": "Ideal for internal tools, portals, workflows, and MVP launches, low-code pairs business agility with IT governance. Professional developers still extend platforms with APIs, security policies, and custom logic when deeper capability is required — combining speed with enterprise readiness.",
+      "ctaText": "At Harshal IT Soft, we help you choose and deliver low-code solutions that fit your processes. Get in touch to accelerate your next application."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Low Code",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Low-code development shines when speed and business alignment matter:",
+      "consIntro": "Understand these limits before committing fully to low-code:",
+      "pros": [
+        {
+          "title": "Rapid Time-to-Value",
+          "content": "Visual builders and templates cut weeks from delivery cycles. Stakeholders see working apps sooner and refine requirements with real feedback."
+        },
+        {
+          "title": "Lower Development Cost",
+          "content": "Fewer hand-coded screens and workflows reduce effort. Citizen developers and IT can collaborate under shared standards and environments."
+        },
+        {
+          "title": "Built-in Integrations",
+          "content": "Connectors for CRM, ERP, Microsoft 365, databases, and databases simplify connectivity. Teams focus on process design instead of boilerplate integration code."
+        },
+        {
+          "title": "Governance Friendly",
+          "content": "Modern platforms offer environments, ALM pipelines, and security roles so IT can keep apps compliant as they scale across the organization."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Platform Constraints",
+          "content": "Complex custom UX or extreme performance needs may exceed platform limits. Hybrid approaches with pro-code extensions are often the pragmatic path."
+        },
+        {
+          "title": "Vendor Lock-In",
+          "content": "Apps are tied to the platform’s licensing and runtime. Exit strategies and architecture boundaries should be considered early."
+        },
+        {
+          "title": "Skill Mix Still Matters",
+          "content": "Successful programs need solution architects who understand data models, security, and integration — not only drag-and-drop builders."
+        }
+      ]
+    }
+  },
+  "technology-mobile": {
+    "type": "technology",
+    "slug": "technology-mobile",
+    "metadata": {
+      "title": "Mobile Application Development Services | iOS & Android Apps",
+      "description": "Create polished mobile apps tailored to your users. Harshal IT Soft delivers secure, high-performing iOS, Android, and cross-platform applications."
+    },
+    "header": {
+      "title": "Mobile Application Development",
+      "breadcrumb": "Mobile",
+      "poster": "mobile-app-video-thumbnail.webp",
+      "video": "mobile-app-video-background.mp4"
+    },
+    "about": {
+      "heading": "What is a Mobile Application?",
+      "image": "timekeeper-payments-page-3d-transperant.webp",
+      "imageAlt": "Mobile device showing an application screen",
+      "summary": "Designed to run on smartphones and tablets, mobile applications are distributed through app stores and deliver focused, always-available experiences. Regardless of your service type, we can create a mobile app tailored to your needs and user satisfaction.",
+      "details": "Depending on the OS, native or cross-platform builds are created for a smoother experience. Modern mobile apps combine intuitive UI, offline capability, push notifications, and secure APIs — helping brands engage customers and field teams wherever they work.",
+      "ctaText": "Let’s explore the right approach for your mobile product with Harshal IT Soft — from concept and design through store release and support."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Mobile Apps",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Mobile applications offer distinct advantages for customer and workforce engagement:",
+      "consIntro": "A few challenges worth planning for in mobile programs:",
+      "pros": [
+        {
+          "title": "On-the-Go Access",
+          "content": "Users carry your product in their pocket. Features like location, camera, and biometrics enable convenient, context-aware experiences."
+        },
+        {
+          "title": "Stronger Engagement",
+          "content": "Push notifications, personalization, and smooth performance keep users connected. Apps often outperform mobile websites for retention and conversions."
+        },
+        {
+          "title": "Offline Capability",
+          "content": "Critical workflows can continue without a network, syncing when connectivity returns — valuable for field service, healthcare, and travel scenarios."
+        },
+        {
+          "title": "Cross-Platform Options",
+          "content": "Frameworks such as .NET MAUI, Xamarin, and React Native help share logic across iOS and Android while preserving native feel where it matters."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Store & Device Diversity",
+          "content": "App Store guidelines, OS versions, and device form factors add release complexity. Testing and update strategies must cover a wide matrix."
+        },
+        {
+          "title": "Higher Upfront Investment",
+          "content": "Quality mobile UX, security, and performance demand deliberate design and engineering. Shortcuts often show up as poor reviews."
+        },
+        {
+          "title": "Ongoing Maintenance",
+          "content": "OS updates and third-party SDK changes require continuous care. Budgeting for support after launch is essential."
+        }
+      ]
+    }
+  },
+  "technology-web": {
+    "type": "technology",
+    "slug": "technology-web",
+    "metadata": {
+      "title": "Web Application Development Services | Secure Web Platforms",
+      "description": "We develop secure, user-friendly, data-driven web solutions that empower providers and users. Partner with Harshal IT Soft for modern web applications."
+    },
+    "header": {
+      "title": "Web Application Development",
+      "breadcrumb": "Web",
+      "poster": "web-app-video-thumbnail-new.webp",
+      "video": "web-app.mp4"
+    },
+    "about": {
+      "heading": "What is a Web Application?",
+      "image": "web-application-desktop-mockup.webp",
+      "imageAlt": "Laptop showing a modern web application",
+      "summary": "Stored on a remote server, a web application is accessible through internet browsers. We develop web solutions that empower service providers and users with secure, user-friendly, and data-driven platforms.",
+      "details": "Typical web apps run with a web server, an application server, and a database. While web servers handle client requests, application servers execute business logic and databases store information. The result is a centrally maintained product that reaches users on any capable device without app-store friction.",
+      "ctaText": "Could your organization benefit from a custom web platform? Get in touch with Harshal IT Soft to discuss architecture, UX, and delivery."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Web Apps",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Web applications remain a cornerstone of digital delivery for good reason:",
+      "consIntro": "Keep these considerations in mind when choosing a web-first approach:",
+      "pros": [
+        {
+          "title": "Broad Accessibility",
+          "content": "Users access the app from browsers on desktops, tablets, and phones. There is no mandatory install, which lowers adoption friction."
+        },
+        {
+          "title": "Centralized Updates",
+          "content": "Improvements go live on the server once and reach everyone immediately. Support teams avoid chasing client install versions."
+        },
+        {
+          "title": "Secure & Compliant Delivery",
+          "content": "Modern stacks support SSO, role-based access, encryption, and audit trails — critical for healthcare, finance, and enterprise portals."
+        },
+        {
+          "title": "Rich Integrations",
+          "content": "REST APIs, payment gateways, analytics, and cloud services plug in cleanly, turning a website into a full business platform."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Connectivity Dependence",
+          "content": "Most features need a network connection. Offline strategies require extra design when field or remote use is critical."
+        },
+        {
+          "title": "Browser Variability",
+          "content": "Differences across browsers and versions demand careful testing and progressive enhancement for consistent UX."
+        },
+        {
+          "title": "Performance Discipline",
+          "content": "Heavy pages and unoptimized assets hurt engagement. Performance budgets, caching, and CDN strategy are part of quality delivery."
+        }
+      ]
+    }
+  },
+  "technology-api": {
+    "type": "technology",
+    "slug": "technology-api",
+    "metadata": {
+      "title": "API Development Services | Secure Integrations & Platforms",
+      "description": "Transform your application into a versatile platform with robust APIs. Harshal IT Soft builds secure, scalable APIs that connect systems and services seamlessly."
+    },
+    "header": {
+      "title": "API Development",
+      "breadcrumb": "API",
+      "poster": "RestAPI.webp",
+      "video": "node-js-tech-video-background-new.mp4"
+    },
+    "about": {
+      "heading": "What is API Development?",
+      "image": "Microservices.webp",
+      "imageAlt": "Diagram representing APIs connecting microservices and systems",
+      "summary": "An API (Application Programming Interface) defines how software components communicate. Our API development expertise can transform your application into a versatile platform that seamlessly connects with other systems and services.",
+      "details": "Well-designed REST or GraphQL APIs expose clear contracts for partners, mobile clients, and internal teams. With authentication, rate limiting, versioning, and documentation, APIs become the backbone of integrations, microservices, and digital ecosystems — ready to grow with your business.",
+      "ctaText": "At Harshal IT Soft, we design and implement APIs that are secure, documented, and built for scale. Contact us to modernize your integrations."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Strong APIs",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Purpose-built APIs unlock flexibility across products and partners:",
+      "consIntro": "API programs succeed when these factors are addressed early:",
+      "pros": [
+        {
+          "title": "Seamless System Connectivity",
+          "content": "Connect CRM, payments, EHR, logistics, and custom apps without brittle point-to-point hacks. Teams reuse a stable interface across channels."
+        },
+        {
+          "title": "Faster Product Innovation",
+          "content": "Frontends and partners can ship independently against a published contract. New experiences reuse the same backend capabilities."
+        },
+        {
+          "title": "Platform Monetization",
+          "content": "Public or partner APIs open new revenue and ecosystem opportunities while you retain control through keys, tiers, and policies."
+        },
+        {
+          "title": "Consistency & Reuse",
+          "content": "Shared validation, logging, and security patterns reduce duplication. Microservices can evolve behind a stable external facade."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Security Surface Area",
+          "content": "Exposed endpoints must be hardened with auth, least privilege, encryption, and monitoring. Poorly protected APIs become attack vectors."
+        },
+        {
+          "title": "Versioning Discipline",
+          "content": "Breaking changes frustrate clients. Clear versioning and deprecation policies are required for long-lived integrations."
+        },
+        {
+          "title": "Operational Ownership",
+          "content": "APIs need SLAs, observability, and support. Treating them as ‘just endpoints’ leads to brittle reliability."
+        }
+      ]
+    }
+  },
+  "technology-desktop": {
+    "type": "technology",
+    "slug": "technology-desktop",
+    "metadata": {
+      "title": "Desktop Application Development Services | Secure Desktop Software",
+      "description": "Build reliable desktop applications for Windows and cross-platform use. Harshal IT Soft delivers secure software for offline work and sensitive data scenarios."
+    },
+    "header": {
+      "title": "Desktop Application Development",
+      "breadcrumb": "Desktop",
+      "poster": "desktop-application-mockup.webp",
+      "video": "desktop-app.mp4"
+    },
+    "about": {
+      "heading": "What is a Desktop Application?",
+      "image": "desktop-application-mockup.webp",
+      "imageAlt": "Monitor showing a desktop application interface",
+      "summary": "A desktop application is a standalone program designed for computers to handle specific tasks — from operations tools to specialized line-of-business software. Through our desktop applications, you can securely access and share essential information across devices and platforms.",
+      "details": "These programs can minimize human error and deliver faster output, including when internet access is limited. Desktop software is often the best choice for businesses that prefer keeping sensitive data on local or controlled networks rather than fully cloud-exposed systems, while still integrating with APIs when needed.",
+      "ctaText": "Backed by deep .NET and Windows experience, Harshal IT Soft builds desktop solutions that fit your workflows. Reach out to discuss your next application."
+    },
+    "proCons": {
+      "prosHeading": "Benefits of Desktop Apps",
+      "consHeading": "Points to Consider",
+      "prosIntro": "Desktop applications still excel for performance-sensitive and offline scenarios:",
+      "consIntro": "Plan for these realities when choosing desktop delivery:",
+      "pros": [
+        {
+          "title": "Offline Reliability",
+          "content": "Critical work continues without a stable internet connection. Local processing and storage keep teams productive in constrained environments."
+        },
+        {
+          "title": "Hardware & OS Integration",
+          "content": "Desktop apps can leverage printers, scanners, COM ports, and OS services more deeply than browsers typically allow."
+        },
+        {
+          "title": "Strong Performance",
+          "content": "Native or near-native stacks handle heavy computation, large datasets, and rich UI with predictable performance."
+        },
+        {
+          "title": "Data Control",
+          "content": "Sensitive information can stay within your network perimeter, supporting compliance and internal security policies."
+        }
+      ],
+      "cons": [
+        {
+          "title": "Distribution & Updates",
+          "content": "Installers, permissions, and version rollout need a deliberate strategy, especially across many workstations."
+        },
+        {
+          "title": "Platform Targeting",
+          "content": "Supporting multiple OS versions adds testing effort. Cross-platform frameworks help, but native integrations may still diverge."
+        },
+        {
+          "title": "Remote Collaboration Trade-offs",
+          "content": "Real-time multi-user collaboration is often easier in web/cloud products. Hybrid architectures can bridge the gap when needed."
+        }
+      ]
+    }
   }
 }
